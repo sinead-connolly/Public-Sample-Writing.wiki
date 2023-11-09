@@ -23,8 +23,8 @@ This is a sample table.
 
 #### Insert a link to a Video
 <div align="left">
-     <a href="https://www.youtube.com/shorts/watch?v=O5WOyZadFm0">
-             <img src="https://img.youtube.com/shorts/vi/O5WOyZadFm0/0.jpg" style="width=100%;">
+     <a href="https://www.youtube.com/watch?v=Opxhh9Oh3rg">
+             <img src="https://i.ytimg.com/vi/Opxhh9Oh3rg/hqdefault.jpg" style="width=100%;"> 
      </a>
 
 ##### Heading 5
