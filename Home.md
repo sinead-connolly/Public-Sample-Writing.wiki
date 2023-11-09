@@ -26,7 +26,7 @@ This is a sample table.
      <a href="https://www.youtube.com/watch?v=Opxhh9Oh3rg">
              <img src="https://i.ytimg.com/vi/Opxhh9Oh3rg/hqdefault.jpg" style="width=100%;"> 
      </a>
-
+</div>
 
 ##### Heading 5
 
